@@ -1,0 +1,11 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="120" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EA5F3D"/>
+      <stop offset="1" stop-color="#F78C7B"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="40" rx="14" fill="url(#g)"/>
+  <path d="M20 12H26L32 24H30L28 20H20V16H28L30 12H32L26 20H28L26 16H20V12Z" fill="#0A0A0A"/>
+  <text x="46" y="26" fill="#0A0A0A" font-family="Inter, sans-serif" font-weight="700" font-size="16">amanKey</text>
+</svg>
