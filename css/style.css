@@ -373,6 +373,18 @@ textarea {
   font-size: 1.5rem;
 }
 
+.service-card .testimonial-meta {
+  margin-top: 1rem;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.service-card .testimonial-meta strong {
+  display: block;
+  color: var(--brand);
+  margin-bottom: 0.3rem;
+}
+
 .service-card {
   min-height: 240px;
 }
@@ -430,6 +442,30 @@ textarea {
   min-width: 200px;
 }
 
+.video-preview-card {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: var(--shadow);
+}
+
+.video-preview-card h3 {
+  margin: 0.65rem 0 1rem;
+  font-size: 1.8rem;
+}
+
+.video-preview-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.85;
+  max-width: 58rem;
+}
+
+.video-preview-card .btn {
+  margin-top: 1.5rem;
+}
 
 .property-card img {
   border-radius: 24px;
@@ -536,6 +572,79 @@ select {
 
 .blog-cta .btn {
   padding: 0.95rem 1.6rem;
+}
+
+.featured-article {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 1.75rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: var(--shadow);
+}
+
+.featured-copy h3 {
+  margin: 0.75rem 0 1rem;
+  font-size: 2rem;
+}
+
+.featured-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: rgba(234,95,61,0.12);
+  color: var(--brand);
+  font-size: 0.88rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.featured-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: rgba(234,95,61,0.18);
+  color: var(--brand);
+  font-size: 0.95rem;
+}
+
+.featured-copy p {
+  color: var(--muted);
+  max-width: 58rem;
+  margin-bottom: 1.5rem;
+}
+
+.featured-meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.75rem;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.featured-meta span {
+  color: var(--brand);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.featured-meta p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
 }
 
 .blog-navigation {
